@@ -11,7 +11,7 @@ Me interesa el análisis funcional y el QA: entender qué necesita el negocio, m
 
 - [Tasador de autos usados](https://github.com/vickyvelas/tasador-autos-usados): pipeline en Airflow y modelo de precios con 6,6 % de error, publicado como app web (Python, scikit-learn, Streamlit).
 - [Control climático de un invernadero](https://github.com/vickyvelas/invernadero-control-climatico): Arduino, modelo y control en MATLAB y datos en la nube con ThingSpeak.
-- Sistema experto de triage para mesa de ayuda: mi parte decide cuándo escalar un incidente y a qué equipo, con reglas en Neo4j.
+- [Sistema experto de triage para mesa de ayuda](https://github.com/vickyvelas/sistema-experto-triage-mesa-de-ayuda): mi parte decide cuándo escalar un incidente y a qué equipo, con reglas en Neo4j.
 - [Gestión de trámites](https://github.com/vickyvelas/gestion-tramites): análisis, diseño e implementación de un sistema de turnos y trámites (Java, JSF).
 - [Where's Wally](https://github.com/vickyvelas/RedesNeuronales-G8-Wheres_Wally): detección con redes neuronales en PyTorch.
 - [TecnoShow](https://github.com/vickyvelas/TecnoShow): catálogo web para un negocio real de Mendoza.
